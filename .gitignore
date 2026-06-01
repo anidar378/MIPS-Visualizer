@@ -1,0 +1,24 @@
+# Java/IDE ignores
+*.class
+*.jar
+*.war
+*.ear
+target/
+out/
+bin/
+build/
+*.log
+
+# IDEs
+.idea/
+.classpath
+.project
+.settings/
+*.iml
+
+# macOS
+.DS_Store
+
+# Misc
+.vscode/
+node_modules/
